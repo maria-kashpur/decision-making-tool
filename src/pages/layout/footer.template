@@ -1,0 +1,6 @@
+<style>
+  footer {
+    color: green;
+  }
+</style>
+<footer slot="footer">footer</footer>

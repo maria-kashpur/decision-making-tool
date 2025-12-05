@@ -1,0 +1,11 @@
+<style>
+  h2 {
+    color: blue;
+  }
+</style>
+<slot name="header">${props.header ?? ""}</slot>
+<main>
+  <h2>MAIN PAGE</h2>
+</main>
+<slot name="footer">${props.footer ?? ""}</slot>
+

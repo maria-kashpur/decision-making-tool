@@ -1,0 +1,22 @@
+<style>
+  .header {
+    color: red;
+  }
+  .l {
+    color: yellow;
+    text-decoration: none;
+  }
+  link-to::part(a) {
+    color: gray;
+    &:hover {
+      color: aqua;
+    }
+  }
+</style>
+<header slot="header" class="header">
+  <h1>SPA</h1>
+  <nav-link href="/" text="Main"></nav-link>
+  <nav-link href="/test" text="Test"></nav-link>
+  <nav-link href="/not" text="404"></nav-link>
+  <link-to href="/test" text="link" class="l"></link-to>
+</header>
